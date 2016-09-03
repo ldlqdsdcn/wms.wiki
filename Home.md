@@ -1,2 +1,1 @@
-Welcome to the wms wiki!
-mysql 数据库文件
+可扩展的WMS系统，提供了一个WMS系统的内核功能，其业务模块，可以通过代码生成工具生成。
